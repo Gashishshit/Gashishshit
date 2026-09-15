@@ -8,7 +8,7 @@ Systems Analyst | Database Developer | Software Engineer
 
 ## 🎯 Profile
 
-3rd year student of *Software Engineering* at Don State Technical University. I specialize in systems analysis and data management, with practical experience in designing system architecture and database solutions.
+4th year student of *Software Engineering* at Don State Technical University. I specialize in systems analysis and data management, with practical experience in designing system architecture and database solutions.
 
 **Professional focus:**
 - Systems analysis and business process modeling
